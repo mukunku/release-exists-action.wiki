@@ -4,7 +4,7 @@ By default this action reads the automatically available `github.token` value fr
 
 However if users want to provide their own token they may do so by passing a `GITHUB_TOKEN` environment variable:
 ```
-- uses: mukunku/release-exists-action@v1.0.0
+- uses: mukunku/release-exists-action@v1.1.0
   id: check-release
   with: 
     tag: 'v1'
